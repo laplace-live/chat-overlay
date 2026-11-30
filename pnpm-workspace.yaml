@@ -5,3 +5,4 @@ allowBuilds:
   unrs-resolver: true
 minimumReleaseAgeExclude:
   - "@laplace.live/event-bridge-sdk"
+  - "@laplace.live/chat-sdk"

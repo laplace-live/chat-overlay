@@ -19,7 +19,7 @@ import type {
   SuperChat,
   System,
   Toast,
-} from '@laplace.live/event-types'
+} from '@laplace.live/chat-sdk'
 
 import { randomAvatar } from './mock-events'
 

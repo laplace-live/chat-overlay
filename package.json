@@ -26,6 +26,7 @@
     "url": "https://github.com/laplace-live/chat-overlay.git"
   },
   "dependencies": {
+    "@laplace.live/chat-sdk": "^1.0.0",
     "@laplace.live/event-bridge-sdk": "^1.2.2",
     "@tabler/icons-react": "^3.53.0",
     "class-variance-authority": "^0.7.1",

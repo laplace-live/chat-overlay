@@ -1,4 +1,4 @@
-import type { Gift } from '@laplace.live/event-types'
+import type { Gift } from '@laplace.live/chat-sdk'
 import { cva } from 'class-variance-authority'
 
 import { cn } from '@/lib/cn'

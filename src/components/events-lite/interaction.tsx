@@ -1,4 +1,4 @@
-import type { Interaction } from '@laplace.live/event-types'
+import type { Interaction } from '@laplace.live/chat-sdk'
 
 import { interactionCopywriting } from '@/utils/event-copywriting'
 

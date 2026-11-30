@@ -10,7 +10,7 @@ import type {
   OnlineUpdate,
   SuperChat,
   Toast,
-} from '@laplace.live/event-types'
+} from '@laplace.live/chat-sdk'
 
 import { avatar, giftIcon } from './art.mts'
 

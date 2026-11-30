@@ -1,4 +1,4 @@
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 
 import { EntryEffectLite } from '@/components/events-lite/entry-effect'
 import { GiftLite } from '@/components/events-lite/gift'

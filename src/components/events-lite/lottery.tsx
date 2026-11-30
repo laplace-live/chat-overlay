@@ -1,4 +1,4 @@
-import type { LotteryResult, LotteryStart } from '@laplace.live/event-types'
+import type { LotteryResult, LotteryStart } from '@laplace.live/chat-sdk'
 
 /**
  * Lite 天选时刻 (lottery) start content: the reward name. Join requirements

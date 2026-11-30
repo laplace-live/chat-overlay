@@ -1,4 +1,4 @@
-import type { Message } from '@laplace.live/event-types'
+import type { Message } from '@laplace.live/chat-sdk'
 
 import { BmoteRenderer } from '@/components/event-primitives/bmote-renderer'
 import { EmoteRenderer } from '@/components/event-primitives/emote-renderer'

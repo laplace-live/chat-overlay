@@ -1,4 +1,4 @@
-import type { LaplaceEvent } from '@laplace.live/event-types'
+import type { LaplaceEvent } from '@laplace.live/chat-sdk'
 
 /**
  * Compact one-line text summary for event types without a dedicated lite renderer (like-click, mvp, live-cutoff, …).

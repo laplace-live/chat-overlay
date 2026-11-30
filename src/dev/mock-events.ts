@@ -16,7 +16,7 @@ import type {
   SuperChat,
   System,
   Toast,
-} from '@laplace.live/event-types'
+} from '@laplace.live/chat-sdk'
 
 /** Event types the overlay actually renders. Anything else renders nothing. */
 export type MockEventType =

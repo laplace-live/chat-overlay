@@ -24,7 +24,7 @@ run ends; nothing you do meanwhile reaches a shot.
 The showcase ([`showcase.mts`](../scripts/screenshots/showcase.mts)) is 星屑电台's first-anniversary singing stream, with a
 提督, a few 舰长, a studio and a newcomer in its chat. Everyone in it is made up, and their avatars and the gift icons are
 drawn in [`art.mts`](../scripts/screenshots/art.mts), so no one's real face, name or message ships in a screenshot. Each
-line becomes the event LAPLACE Chat would push, typed with `@laplace.live/event-types`, so a renamed field fails
+line becomes the event LAPLACE Chat would push, typed with `@laplace.live/chat-sdk`, so a renamed field fails
 `pnpm exec tsc --noEmit` instead of drifting a picture.
 
 ## How a run works

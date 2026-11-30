@@ -1,4 +1,4 @@
-import type { Toast } from '@laplace.live/event-types'
+import type { Toast } from '@laplace.live/chat-sdk'
 import { cva } from 'class-variance-authority'
 
 import { cn } from '@/lib/cn'

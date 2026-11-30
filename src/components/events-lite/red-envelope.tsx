@@ -1,4 +1,4 @@
-import type { RedEnvelopeResult, RedEnvelopeStart } from '@laplace.live/event-types'
+import type { RedEnvelopeResult, RedEnvelopeStart } from '@laplace.live/chat-sdk'
 
 /**
  * Lite red-envelope-start content: "送了红包" + the reward-pool gift icons

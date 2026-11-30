@@ -1,4 +1,4 @@
-import type { EntryEffect } from '@laplace.live/event-types'
+import type { EntryEffect } from '@laplace.live/chat-sdk'
 
 /**
  * Static "来了" — the full effect's text/colors assume an animated background and would be illegible here.

@@ -2,7 +2,6 @@ nodeLinker: hoisted
 blockExoticSubdeps: false
 allowBuilds:
   electron-winstaller: true
-  unrs-resolver: true
 minimumReleaseAgeExclude:
   - "@laplace.live/event-bridge-sdk"
   - "@laplace.live/chat-sdk"

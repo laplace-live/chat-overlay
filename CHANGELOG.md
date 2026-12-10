@@ -1,5 +1,11 @@
 # chat-overlay
 
+## 1.2.6
+
+### Patch Changes
+
+- f4382aa: Update Electron to 45.6.2 with Chromium and V8 security fixes
+
 ## 1.2.5
 
 ### Patch Changes

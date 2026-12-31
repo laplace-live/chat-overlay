@@ -28,7 +28,7 @@
   "dependencies": {
     "@laplace.live/chat-sdk": "^1.0.1",
     "@laplace.live/event-bridge-sdk": "^1.3.0",
-    "@tabler/icons-react": "^3.63.0",
+    "@tabler/icons-react": "^3.64.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.23",
@@ -56,7 +56,7 @@
     "@types/electron-squirrel-startup": "^1.0.2",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "electron": "45.8.2",
+    "electron": "45.8.3",
     "electron-winstaller": "^5.4.4",
     "eslint": "^10.17.0",
     "eslint-import-resolver-typescript": "^4.4.6",
@@ -66,7 +66,7 @@
     "tailwindcss": "^4.3.5",
     "tw-animate-css": "^1.5.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0",
+    "typescript-eslint": "^8.79.0",
     "vite": "^8.4.6"
   },
   "packageManager": "pnpm@11.10.0+sha512.0b7f8b98060031904c017e3a41eb187a16d40eeb829b95c4f8cb03681761fc4ab53dd219115b9b447f4dce1a05a214764461e7d3703392a9f32f9511ce8c86c8"

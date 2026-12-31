@@ -1,5 +1,12 @@
 # chat-overlay
 
+## 1.2.7
+
+### Patch Changes
+
+- 5428af9: Update Electron to 45.8.3 with Windows pass-through and Chromium fixes
+- 696ebd4: Update Electron to 45.8.2 with Chromium and V8 security fixes
+
 ## 1.2.6
 
 ### Patch Changes
